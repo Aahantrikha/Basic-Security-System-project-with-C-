@@ -32,6 +32,7 @@ The program creates or reads `file.txt` in the directory from which it is run. R
 
 - Registration asks for a username, password, and age, but saves only the username and password.
 - Login compares the entered username and password with the two lines in `file.txt`.
+- The login path prints `Incorrect credentials` after the comparison even when the credentials match.
 - Credentials are stored as plain text, and the password is echoed in the successful-login details.
 - The password-change option does not work in the current source: its file-reading loop is not entered, and its output stream is not opened before writing.
 - Some displayed account details come from in-memory input values rather than a complete profile loaded from the file.
